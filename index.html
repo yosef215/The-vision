@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090d14"><title>THE VISION — V</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">V</div><div><b>THE VISION</b><small>INDEPENDENT INTELLIGENCE</small></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <button class="nav active" data-page="dashboard"><span>◫</span> Dashboard</button>
+    <button class="nav" data-page="chat"><span>◉</span> Talk with V</button>
+    <button class="nav" data-page="learning"><span>⌁</span> Learning Lab</button>
+    <button class="nav" data-page="knowledge"><span>▤</span> Knowledge Archive</button>
+    <button class="nav" data-page="research"><span>⌕</span> Research & Goals</button>
+    <div class="side-label second">SYSTEM</div>
+    <button class="nav" data-page="control"><span>⚙</span> Creator Control</button>
+    <div class="sidebar-bottom"><div class="status-dot"></div><div><b>LOCAL SYSTEM</b><small>Foundation online</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menu">☰</button><div class="crumb">THE VISION <span>/</span> <b id="pageName">Dashboard</b></div><div class="top-right"><span class="live"><i></i> SYSTEM ONLINE</span><div class="avatar">C</div></div></header>
+    <section class="page active-page" id="page-dashboard">
+      <div class="eyebrow">CREATOR OVERVIEW / 001</div><h1>Good to see you, <em>Creator.</em></h1><p class="muted">A living workspace for V's development, knowledge, and ongoing progress.</p>
+      <div class="hero"><div><div class="eyebrow aqua">CORE IDENTITY</div><h2>V<span class="cursor"></span></h2><p>An independent intelligence in development.</p><div class="hero-tags"><span>LOCAL ENGINE</span><span>PERSISTENT MEMORY</span><span>LEARNING FOUNDATION</span></div></div><div class="orb-wrap"><div class="orb"><div class="orb-core">V</div></div></div></div>
+      <div class="section-head"><div><div class="eyebrow">SYSTEM SNAPSHOT</div><h3>Development overview</h3></div><span class="muted tiny">LIVE DATABASE COUNTS</span></div>
+      <div class="stats">
+        <div class="stat"><span>CONVERSATION RECORDS</span><b id="count-messages">—</b><small>Messages stored</small></div>
+        <div class="stat"><span>LONG-TERM MEMORIES</span><b id="count-memories">—</b><small>Creator memories</small></div>
+        <div class="stat"><span>KNOWLEDGE ENTRIES</span><b id="count-knowledge">—</b><small>Archive records</small></div>
+        <div class="stat"><span>OPEN GOALS</span><b id="count-goals">—</b><small>Development objectives</small></div>
+      </div>
+      <div class="two-col"><div class="panel"><div class="panel-title"><div><div class="eyebrow">ACTIVITY STREAM</div><h3>Recent system activity</h3></div><span class="pill">RECENT</span></div><div id="recentActivity" class="activity-list"></div></div>
+      <div class="panel"><div class="panel-title"><div><div class="eyebrow">NEXT STAGE</div><h3>Build the intelligence</h3></div></div><p class="muted">This foundation is designed to grow in independent modules. Start by teaching V reliable knowledge, then expand retrieval, reasoning, research, and evaluation.</p><button class="primary" data-go="knowledge">Open knowledge archive ↗</button></div></div>
+    </section>
+
+    <section class="page" id="page-chat"><div class="eyebrow">INTERACTION / 002</div><h1>Talk with <em>V.</em></h1><p class="muted">A persistent conversation connected to V's local knowledge archive.</p><div class="chatbox"><div class="chat-head"><div class="mini-orb">V</div><div><b>V · Core interface</b><small><i class="status-dot"></i> Local response engine</small></div><button class="subtle" id="clearChat">Clear view</button></div><div class="messages" id="messages"><div class="bubble assistant"><b>V</b><p>Hello, Creator. I'm online. My current capabilities are still developing, but my memory and knowledge archive are connected. What shall we work on?</p></div></div><form id="chatForm" class="composer"><textarea id="chatInput" rows="1" placeholder="Message V..." required></textarea><button class="send" aria-label="Send">↑</button></form><div class="chat-foot">V can retrieve saved knowledge. Internet research and advanced language generation are not connected yet.</div></div></section>
+
+    <section class="page" id="page-learning"><div class="eyebrow">DEVELOPMENT / 003</div><h1>Learning <em>Lab.</em></h1><p class="muted">Record what V studies, tests, discovers, and improves.</p><div class="panel form-panel"><h3>Record a learning activity</h3><form id="activityForm" class="stack"><input name="title" placeholder="What is V learning?" required><textarea name="detail" placeholder="Research question, experiment, result, or notes..." rows="3"></textarea><div class="form-row"><select name="kind"><option>Learning</option><option>Experiment</option><option>Evaluation</option><option>System</option></select><select name="status"><option>Proposed</option><option>In progress</option><option>Completed</option><option>Needs review</option></select></div><button class="primary">Save activity</button></form></div><div class="section-head"><div><div class="eyebrow">HISTORY</div><h3>Learning activity log</h3></div></div><div id="activityList" class="record-list"></div></section>
+
+    <section class="page" id="page-knowledge"><div class="eyebrow">INTERNAL LIBRARY / 004</div><h1>Knowledge <em>Archive.</em></h1><p class="muted">A growing library V can search when responding. Add reliable information and preserve its source.</p><div class="panel form-panel"><h3>Add knowledge to V</h3><form id="knowledgeForm" class="stack"><input name="title" placeholder="Knowledge title" required><textarea name="content" placeholder="Write the information V should be able to retrieve..." rows="4" required></textarea><div class="form-row"><input name="subject" placeholder="Subject (e.g. Mathematics)" value="General"><input name="source" placeholder="Source (e.g. Creator, book, URL)" value="Creator"></div><select name="status"><option>Unverified</option><option>Verified</option><option>Needs review</option></select><button class="primary">Add to archive</button></form></div><div class="section-head"><div><div class="eyebrow">STORED KNOWLEDGE</div><h3>Archive entries</h3></div><input id="knowledgeSearch" class="search" placeholder="Search archive..."></div><div id="knowledgeList" class="record-list"></div></section>
+
+    <section class="page" id="page-research"><div class="eyebrow">INITIATIVE / 005</div><h1>Research & <em>Goals.</em></h1><p class="muted">Plan investigations and track the objectives that shape V's development.</p><div class="panel form-panel"><h3>Propose a development goal</h3><form id="goalForm" class="stack"><input name="title" placeholder="Goal title" required><textarea name="detail" rows="2" placeholder="Why does this matter? What would success look like?"></textarea><button class="primary">Create goal</button></form></div><div class="section-head"><div><div class="eyebrow">OBJECTIVES</div><h3>Development roadmap</h3></div></div><div id="goalList" class="record-list"></div><div class="notice"><b>Research status</b><p>Internet search and autonomous background research are not yet connected. This area currently records research plans and progress honestly; it does not fabricate completed research.</p></div></section>
+
+    <section class="page" id="page-control"><div class="eyebrow">SYSTEM GOVERNANCE / 006</div><h1>Creator <em>Control.</em></h1><p class="muted">Manage V's identity and the permissions of this early foundation.</p><div class="panel form-panel"><h3>Identity configuration</h3><form id="settingsForm" class="stack"><label>AI name<input name="ai_name" value="V"></label><label>Project name<input name="project_name" value="THE VISION"></label><label>Creator label<input name="creator_name" value="Creator"></label><label class="toggle-row"><span><b>Background learning</b><small>Enables the setting only; no autonomous worker is connected yet.</small></span><input type="checkbox" name="learning_enabled"></label><button class="primary">Save settings</button></form></div><div class="panel"><div class="eyebrow">OWNERSHIP & SAFETY</div><h3>Operational boundaries</h3><ul class="safety-list"><li>V cannot spend money or create external accounts.</li><li>V cannot modify production code on its own.</li><li>Knowledge entries retain their source and verification status.</li><li>Autonomous internet research is not active in this version.</li><li>Database files remain in the project's <code>data/</code> folder.</li></ul></div></section>
+    <footer>THE VISION <span>·</span> V FOUNDATION <span>·</span> PRIVATE WORKSPACE</footer>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
